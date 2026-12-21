@@ -17,6 +17,30 @@ labels:
 - id: deployed-in-practice
   label: Deployed in Practice
 papers:
+- id: MittalCaYeYeWuChCaKoZeNa26
+  year: 2027
+  title: 'LatentGym: A Testbed for Cross-Task Experiential Learning with Controllable Latent Structure'
+  authors: Daksh Mittal, Tommaso Castellani, Thomson Yen, Naimeng Ye, Fangyu Wu, Minghui Chen, Tiffany Cai, Emmanouil Koukoumidis, William Zeng, and Hongseok Namkoong
+  authors_html: <a href="https://sites.google.com/view/dakshmittal/home">Daksh Mittal</a>, <a href="https://scholar.google.com/citations?user=SHg-CF0AAAAJ&amp;hl=en">Tommaso Castellani</a>, <a href="https://thomsonyen.github.io/">Thomson Yen</a>, <a href="https://naimengye.github.io/">Naimeng Ye</a>, Fangyu Wu, Minghui Chen, <a href="https://tc2718.github.io/">Tiffany Cai</a>, Emmanouil Koukoumidis, William Zeng, and Hongseok Namkoong
+  venue: "International Conference on Learning Representations (ICLR) 2027"
+  url: https://arxiv.org/abs/2606.15306
+  tags:
+  - experiential learning
+  - benchmarks
+  - latent structure
+  - agents
+  selected: true
+  links:
+  - label: Code
+    url: https://github.com/namkoong-lab/LatentGym
+  - label: Blog
+    url: https://dakshmittal30.github.io/LatentGym-Experiential-Learning/
+  - label: Data
+    url: https://huggingface.co/collections/namkoong-lab/latentgym-6a22ddf5339b7ef0423934c6
+  labels:
+  - continual-learning
+  - benchmarks
+  sort_key: 7972-0000
 - id: BoyarskyEgNa26
   year: 2026
   title: A Sensitivity Framework for Assessing External Validity
@@ -110,29 +134,6 @@ papers:
   labels:
   - benchmarks
   sort_key: 7973-0004
-- id: MittalCaYeYeWuChCaKoZeNa26
-  year: 2026
-  title: 'LatentGym: A Testbed for Cross-Task Experiential Learning with Controllable Latent Structure'
-  authors: Daksh Mittal, Tommaso Castellani, Thomson Yen, Naimeng Ye, Fangyu Wu, Minghui Chen, Tiffany Cai, Emmanouil Koukoumidis, William Zeng, and Hongseok Namkoong
-  authors_html: <a href="https://sites.google.com/view/dakshmittal/home">Daksh Mittal</a>, <a href="https://scholar.google.com/citations?user=SHg-CF0AAAAJ&amp;hl=en">Tommaso Castellani</a>, <a href="https://thomsonyen.github.io/">Thomson Yen</a>, <a href="https://naimengye.github.io/">Naimeng Ye</a>, Fangyu Wu, Minghui Chen, <a href="https://tc2718.github.io/">Tiffany Cai</a>, Emmanouil Koukoumidis, William Zeng, and Hongseok Namkoong
-  url: https://arxiv.org/abs/2606.15306
-  tags:
-  - experiential learning
-  - benchmarks
-  - latent structure
-  - agents
-  selected: true
-  links:
-  - label: Code
-    url: https://github.com/namkoong-lab/LatentGym
-  - label: Blog
-    url: https://dakshmittal30.github.io/LatentGym-Experiential-Learning/
-  - label: Data
-    url: https://huggingface.co/collections/namkoong-lab/latentgym-6a22ddf5339b7ef0423934c6
-  labels:
-  - continual-learning
-  - benchmarks
-  sort_key: 7973-0005
 - id: DongMiNa26
   year: 2026
   title: Empirical Rigor Through Benchmarking in Operations Research
